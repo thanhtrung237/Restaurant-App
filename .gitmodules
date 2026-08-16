@@ -1,0 +1,6 @@
+[submodule "Restaurant-Backend"]
+	path = Restaurant-Backend
+	url = https://github.com/thanhtrung237/Restaurant-Backend.git
+[submodule "Restaurant-Frontend"]
+	path = Restaurant-Frontend
+	url = https://github.com/thanhtrung237/Restaurant-Frontend.git
